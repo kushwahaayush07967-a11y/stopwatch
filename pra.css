@@ -1,0 +1,63 @@
+* { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+
+
+
+body {
+margin: 0;
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background: linear-gradient(135deg, #141e30, #243b55);
+color: #fff;
+}
+
+
+.app {
+background: rgba(255,255,255,0.1);
+padding: 30px;
+border-radius: 20px;
+text-align: center;
+width: 320px;
+box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+h1 { margin-bottom: 15px;
+
+
+}
+
+
+.time {
+font-size: 40px;
+margin: 20px 0;
+letter-spacing: 2px;
+}
+
+
+.buttons {
+display: flex;
+justify-content: center;
+gap: 10px;
+}
+
+
+button {
+padding: 10px 16px;
+border: none;
+border-radius: 10px;
+cursor: pointer;
+font-size: 14px;
+transition: 0.3s;
+}
+
+button:hover { transform: scale(1.08); }
+
+
+.start { background: #00ffcc; }
+.stop { background: #ff5c5c; color: #fff; }
+.reset { background: #ffd369; }
+
+.fa-stopwatch {
+    font-size: 40px;
+}
